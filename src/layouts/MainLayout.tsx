@@ -86,7 +86,7 @@ export const MainLayout: React.FC = () => {
         </div>
       </div>
       <main><Outlet /></main>
-      <p className='text-xs font-mono absolute right-1 bottom-1 select-none event-pointer-none'>Unreleased V1.2</p>
+      <p className='text-xs font-mono absolute right-1 bottom-1 select-none event-pointer-none'>Unreleased V1.0</p>
     </div>
   );
 };
