@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gate-900: #070b14;
+  --color-gate-800: #0f172a;
+  --color-gate-700: #1e293b;
+  --color-gate-accent: #06b6d4;
+  --color-gate-glow: #22d3ee;
+  --color-sabah-red: #f5352f;
+  --color-sabah-blue: #1a89d0;
+  --color-sabah-babyblue: #75c8f9;
+  
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
